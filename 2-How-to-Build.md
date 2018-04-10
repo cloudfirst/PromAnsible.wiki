@@ -14,3 +14,9 @@ sudo pip install pyinstaller pexpect pyzmq
 cd PromAnsible/
 dpkg-buildpackage
 ```
+
+### Distribution
+```
+make publish
+```
+上面这条命令，会把新生成的deb包，拷贝到[promansible-install](https://github.com/cloudfirst/promansible-Install)安装脚本的指定目录下，方便后续自动化安装
