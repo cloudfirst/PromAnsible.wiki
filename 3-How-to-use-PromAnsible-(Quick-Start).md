@@ -1,24 +1,41 @@
 # 1. Portal门户入口
-下图是PromAnsible的门户入口
+成功安装后，PromAnsible的门户入口如下图所示
 
-![](https://s18.postimg.org/f7trk7zp5/portal.png)
+![](https://s5.postimg.cc/v5mdjv5yf/portal.png)
 
 # 2. 自动化监控
-监控显示是基于grafana实现的，下面是grafana的登录窗口。缺省账户和密码都是admin.
+自动化监控是基于grafana实现的，缺省账户和密码都是admin.
 
-![](https://s18.postimg.org/6csx9rns9/grafana-login.png)
+![](https://s5.postimg.cc/j3qzpru5z/grafana-login.png)
 
 ## 2.1 设置监控数据来源
-我们的数据是来源于prometheus服务的，因此，设置数据来源如下图所示：
-![](https://s18.postimg.org/lliuntceh/grafana-add-datasource.png)
-![](https://s18.postimg.org/mnt16dand/grafana-add-datasource-2.png)
+我们的数据是来源于prometheus服务的，因此，如下图所示来设置数据来源：
+
+![](https://s5.postimg.cc/6p47pgxiv/grafana-add-datasource-2.png)
 
 ## 2.2 添加被监控服务器和设备
-![](https://s18.postimg.org/not9vcmg9/mgr-login.png)
-### 2.2.1 添加服务器
-![](https://s18.postimg.org/bmxw1cieh/mgr-server.png)
+现在从portal中登录进入“自动化运维”，缺省账户和密码都是admin.
 
-![](https://s18.postimg.org/cp82k28zd/mgr-server-add-edit.png)
+![](https://s5.postimg.cc/8tokqlh5z/mgr-login.png)
+
+登录成功后的管理界面如下图所示：
+
+![](https://s5.postimg.cc/wkny8qjxz/mgr.png)
+
+其中，注意服务器类型中的参数(注意大小写)
+- NODE 代表Linux服务器，其监听端口为9100
+- WIN_NODE 代表Windows服务器，其监听端口为9182
+管理员可以根据需要添加其它服务器类型和监听端口，例如数据库服务器，WEB服务器等。
+
+### 2.2.1 添加服务器
+这是服务器的管理界面
+
+![](https://s5.postimg.cc/j3qzpx72f/mgr-server.png)
+
+这是添加新的服务器的输入窗口
+
+![](https://s5.postimg.cc/ll2qx6yon/mgr-server-add-edit.png)
+
 ### 2.2.2 添加网络设备
 
 ## 2.3 导入Dashboard文件
