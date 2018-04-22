@@ -10,13 +10,17 @@ sudo pip install pyinstaller pexpect pyzmq
 ```
 
 ### Build
+PromAnsible配套有ansible安装脚本[promansible-install](https://github.com/cloudfirst/promansible-Install)和ansible扩展脚本[sample-ansible-script-for-promansible](https://github.com/cloudfirst/sample-ansible-script-for-promansible)。
+
+PromAnsible编译出来的deb包，通过make publish命令拷贝到这两个脚本的目录中，以便后续的使用。
+
+具体细节，参考各自的repository的README.md文件
 ```
+mkdir ~/src && cd ~/src
+git clone https://github.com/cloudfirst/PromAnsible.git
+git clone https://github.com/cloudfirst/promansible-Install.git
+git clone https://github.com/cloudfirst/sample-ansible-script-for-promansible.git
 cd PromAnsible/
 dpkg-buildpackage
-```
-
-### Distribution
-```
 make publish
 ```
-上面这条命令，会把新生成的deb包，拷贝到[promansible-install](https://github.com/cloudfirst/promansible-Install)安装脚本的指定目录下，方便后续自动化安装
