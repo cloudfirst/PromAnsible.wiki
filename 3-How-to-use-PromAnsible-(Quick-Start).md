@@ -98,7 +98,7 @@ dashboard文件是json格式的文件，定义了读取哪些监控指标数据�
 
 - 初始页面
 
-![](https://s5.postimg.cc/s1pybquuf/-init-page.png)
+![]( https://s5.postimg.cc/78njn7k9j/zdhsz-1.png)
 - 设置Git代码仓库
 
 ![](https://s5.postimg.cc/k8zajt6vr/zdhglsz-set-git.png)
@@ -107,8 +107,22 @@ dashboard文件是json格式的文件，定义了读取哪些监控指标数据�
 ![](https://s5.postimg.cc/z4xtrfd5j/git-clone-log.png)
 - 更新后的页面
 
-![](https://s5.postimg.cc/5d0rc8y1z/-update-page.png)
+![](https://s5.postimg.cc/90gii4yhj/zdhsz-2.png)
 
 ### 3.4 计划任务管理
+点击“定期运行”按钮，如下图所示。
+
+![](https://s5.postimg.cc/kbj667047/schedule-1.png)
+
+并根据wizard的提示完成配置后，就能够在计划任务管理页面中看到新生成的计划任务
 
 ### 3.5 报警自动处理
+在页面上选择一个报警项目，然后点击“添加处理任务”，
+
+![](https://s5.postimg.cc/ebvf2r53r/alarm-server-down.png)
+
+最终的页面显示为
+
+![](https://s5.postimg.cc/oyp8870ef/alarm-renwu.png)
+
+这意味着，当server down的报警消息发出后，配置好的ansible任务将会自动被调用执行。
