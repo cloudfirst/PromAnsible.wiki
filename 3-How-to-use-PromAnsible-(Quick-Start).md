@@ -58,9 +58,15 @@ dashboard文件是json格式的文件，定义了读取哪些监控指标数据�
 - snmp-interface-throughput_rev4-cn.json 网络设备性能指标监控dashboard文件中文版
 
 ## 2.4 监控实例
-### 2.4.1 监控Linux服务器
-### 2.4.2 监控Windows服务器
-### 2.4.3 监控网络设备
+- 监控Linux服务器
+
+![](https://s5.postimg.cc/pbc10ylo7/monitor-linux.png)
+- 监控Windows服务器
+
+![](https://s5.postimg.cc/bvp0b2ah3/monitor-windows.png)
+- 监控网络设备
+
+![](https://s5.postimg.cc/hwmp86mtj/monitor-network.png)
 
 # 3. 自动化管理
 ### 系统参数配置
