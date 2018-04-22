@@ -96,7 +96,18 @@ dashboard文件是json格式的文件，定义了读取哪些监控指标数据�
 
 ### 3.3 自动化管理设置
 
+- 初始页面
 
+![](https://s5.postimg.cc/s1pybquuf/-init-page.png)
+- 设置Git代码仓库
+
+![](https://s5.postimg.cc/k8zajt6vr/zdhglsz-set-git.png)
+- 提取最新的Git代码（先点击“显示日志”按钮再提取git代码）
+
+![](https://s5.postimg.cc/z4xtrfd5j/git-clone-log.png)
+- 更新后的页面
+
+![](https://s5.postimg.cc/5d0rc8y1z/-update-page.png)
 
 ### 3.4 计划任务管理
 
