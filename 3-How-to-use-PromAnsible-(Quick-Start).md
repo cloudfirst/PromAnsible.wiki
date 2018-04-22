@@ -6,8 +6,6 @@
 # 2. 自动化监控
 自动化监控是基于grafana实现的，缺省账户和密码都是admin.
 
-![](https://s5.postimg.cc/j3qzpru5z/grafana-login.png)
-
 ## 2.1 设置监控数据来源
 我们的数据是来源于prometheus服务的，因此，如下图所示来设置数据来源：
 
@@ -15,8 +13,6 @@
 
 ## 2.2 添加被监控服务器和设备
 现在从portal中登录进入“自动化运维”，缺省账户和密码都是admin.
-
-![](https://s5.postimg.cc/8tokqlh5z/mgr-login.png)
 
 登录成功后的管理界面如下图所示：
 
@@ -38,7 +34,23 @@
 
 ### 2.2.2 添加网络设备
 
+这是网络设备的管理界面，可以在此添加和管理网络设备。
+
+![](https://s5.postimg.cc/i2qr097x3/netdevice-mgr.png)
+
+### 2.2.3 生成监控配置文件
+
+在网络设备管理界面和服务器管理界面上的右上角，都有一个“生成监控文件”的按钮，如下图所示
+
+![](https://s5.postimg.cc/96fywvubr/gen-monitor-config.png)
+
+点击后，后台服务会根据配置好的服务器和网络设备信息，自动生成最新的监控配置文件，并自动跳转到监控配置文件的浏览/编辑页面。如下图所示：
+
+![](https://s5.postimg.cc/cekg9dj07/edit-monitor-config.png)
+
+
 ## 2.3 导入Dashboard文件
+
 
 ## 2.4 监控实例
 ### 2.4.1 监控Linux服务器
