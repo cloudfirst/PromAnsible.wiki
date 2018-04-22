@@ -48,9 +48,14 @@
 
 ![](https://s5.postimg.cc/cekg9dj07/edit-monitor-config.png)
 
-
 ## 2.3 导入Dashboard文件
+现在可以导入grafana的dashboard文件，把前面配置的监控功能以图形化的方式展现出来。
 
+dashboard文件是json格式的文件，定义了读取哪些监控指标数据，以及以何种方式显示。我们在[PromAnsible/webconfig/grafana/dashboard/](https://github.com/cloudfirst/PromAnsible/tree/master/webconfig/grafana/dashboard)目录下提供了四份现成的dashboard文件供使用。其中
+- prometheus-system_rev4.json 服务器性能指标监控dashboard文件
+- prometheus-system_rev4-cn.json 服务器性能指标监控dashboard文件中文版
+- snmp-interface-throughput_rev4.json 网络设备性能指标监控dashboard文件
+- snmp-interface-throughput_rev4-cn.json 网络设备性能指标监控dashboard文件中文版
 
 ## 2.4 监控实例
 ### 2.4.1 监控Linux服务器
